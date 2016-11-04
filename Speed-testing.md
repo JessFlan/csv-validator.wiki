@@ -44,10 +44,9 @@ The original version fails on large files as its memory usage even without the u
     sys	0m2.275s
 
 ### JConsole Output
-
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-1GB_fork_memory.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-1GB_fork_overview.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-1GB_fork_summary.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-1GB_fork_memory.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-1GB_fork_overview.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-1GB_fork_summary.png]]
 
 ## 10Gb Large data set
 
@@ -65,9 +64,9 @@ The original version fails on large files as its memory usage even without the u
 
 ### JConsole Output
 
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-10GB_fork_memory.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-10GB_fork_overview.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-10GB_fork_summary.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-10GB_fork_memory.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-10GB_fork_overview.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-10GB_fork_summary.png]]
 
 
 # Original validator 
@@ -91,9 +90,9 @@ The original version fails on large files as its memory usage even without the u
 
 ### JConsole Output
 
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-1GB_master_memory.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-1GB_master_overview.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-1GB_master_summary.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-1GB_master_memory.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-1GB_master_overview.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-1GB_master_summary.png]]
 
 ## 10Gb data set
 
@@ -143,9 +142,9 @@ The original version fails on large files as its memory usage even without the u
 
 ### JConsole Output
 
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-10GB_master_memory.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-10GB_master_overview.png]]
-[[https://github.com/JessFlan/csv-validator/blob/speed_improvements/images/TCP-10GB_master_summary.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-10GB_master_memory.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-10GB_master_overview.png]]
+[[https://raw.githubusercontent.com/JessFlan/csv-validator/master/images/TCP-10GB_master_summary.png]]
 
 
 
